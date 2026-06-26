@@ -15,4 +15,4 @@ This repository documents my journey learning FastAPI and Backend Development.
 
 ## Goal
 
-Build real-world backend projects and improve my backend engineering skills.
+Build real-world backend projects while learning FastAPI from scratch.
